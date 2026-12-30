@@ -1,0 +1,23 @@
+[server]
+maxUploadSize = 200
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "stacktrace"
+
+[theme]
+font = "sans-serif"
+baseRadius = "medium"
+showSidebarBorder = true
+
+[theme.light]
+primaryColor = "#11567F"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F7FA"
+textColor = "#1B2733"
+
+[theme.dark]
+primaryColor = "#29B5E8"
+backgroundColor = "#0E1720"
+secondaryBackgroundColor = "#17232E"
+textColor = "#E6EDF3"
